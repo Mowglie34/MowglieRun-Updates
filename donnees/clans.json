@@ -1,0 +1,277 @@
+{
+ "_aide": "Guerres de clans de MowglieRun (commerces de Looty Bay et districts de Sunny Canyon). statut : kefir = officiel (annonces Steam de Kefir, centre d'aide Kefir) ; jeu = écran ou texte du jeu (vu en jeu, ou capture publiée par un guide) ; joueur = dit par un joueur (vidéo BoulCrew du 27 nov. 2026) ; guides = sites de fans, pas confirmé. groupes[].revenu_h = revenu par heure ; commerces[].vu = ce qui a été vu à l'écran pour ce commerce ; reperes = identifiants de data/carte/reperes.json (pour la carte). Montants en $.",
+ "maj": "28 nov. 2026",
+ "intro": "Un clan peut prendre des commerces de Looty Bay (22 points de conquête) et des districts de Sunny Canyon. Les deux rapportent de l'argent et un meilleur blanchiment au clan. Kefir a expliqué le principe mais donne peu de chiffres : chaque info dit d'où elle vient.",
+ "etapes": [
+  {
+   "t": "Créer le clan",
+   "txt": "Onglet Clan du menu, avec de l'argent blanchi sur ton compte en banque. Jusqu'à 100 joueurs, sur ton serveur seulement. Le jeu demande 5 000 $ ; à 3, vous pouvez déjà vous battre pour les commerces.",
+   "statut": "kefir"
+  },
+  {
+   "t": "Réclamer",
+   "txt": "Commerce : panneau « Control over businesses » à l'entrée du bâtiment (touche E). Il faut être membre du clan, au rang d'Officier ou plus, et avoir le minimum sur le compte du clan. District : depuis son écran de contrôle.",
+   "statut": "jeu"
+  },
+  {
+   "t": "Miser",
+   "txt": "Pendant les enchères (« sit-down »), les chefs choisissent les 2 clans prêts à céder la plus grosse part : seuls ces deux-là se battent. Les guides disent qu'une réclamation retirée avant la fin rend la mise.",
+   "statut": "jeu"
+  },
+  {
+   "t": "Se battre",
+   "txt": "À l'heure prévue, en équipes de 3, 6 ou 12. Attaquants : éliminer tout le monde ou prendre le lieu (drapeau). Défenseurs : tenir jusqu'à la fin du chrono ou éliminer tout le monde.",
+   "statut": "guides"
+  },
+  {
+   "t": "Encaisser",
+   "txt": "Le gagnant tient le commerce : le panneau affiche son revenu par heure, et le clan blanchit mieux. Il le garde tant qu'un autre clan ne le lui reprend pas.",
+   "statut": "jeu"
+  }
+ ],
+ "groupes": [
+  {
+   "equipe": 3,
+   "mise": 50000,
+   "gain": 250000,
+   "statut": "jeu",
+   "statut_gain": "guides",
+   "commerces": [
+    {
+     "nom": "Cafés (centre-ville, jetée)",
+     "reperes": [
+      "coffre_safe_key_11",
+      "coffre_safe_key_6"
+     ]
+    },
+    {
+     "nom": "Pharmacies (2)",
+     "reperes": [
+      "lieu4",
+      "lieu11"
+     ],
+     "vu": "Pharmacie Est : 3 contre 3, minimum 50 000 $ sur le compte du clan, +83 333 $ par heure."
+    },
+    {
+     "nom": "Supérettes (3)",
+     "reperes": [
+      "lieu3",
+      "coffre_safe_key_8",
+      "lieu10"
+     ]
+    },
+    {
+     "nom": "Armureries (2)",
+     "reperes": [
+      "lieu6",
+      "lieu13"
+     ]
+    },
+    {
+     "nom": "Magasins d'équipement (2)",
+     "reperes": [
+      "lieu5",
+      "lieu12"
+     ]
+    },
+    {
+     "nom": "Hôtels Reef et Seasons",
+     "reperes": [
+      "lieu9",
+      "coffre_safe_key_1"
+     ]
+    },
+    {
+     "nom": "Magasins d'électronique (2)",
+     "reperes": [
+      "electro_dt",
+      "coffre_safe_key_13"
+     ]
+    }
+   ],
+   "revenu_h": 83333,
+   "statut_revenu": "jeu"
+  },
+  {
+   "equipe": 6,
+   "mise": 100000,
+   "gain": 500000,
+   "statut": "joueur",
+   "statut_gain": "guides",
+   "commerces": [
+    {
+     "nom": "Station-service",
+     "reperes": [
+      "lieu1"
+     ]
+    },
+    {
+     "nom": "Club de strip-tease",
+     "reperes": [
+      "lieu8"
+     ]
+    },
+    {
+     "nom": "Bijouteries (2)",
+     "reperes": [
+      "bijouterie_e",
+      "bijouterie_o"
+     ]
+    }
+   ],
+   "revenu_h": 166667,
+   "statut_revenu": "guides"
+  },
+  {
+   "equipe": 12,
+   "mise": 200000,
+   "gain": 900000,
+   "statut": "jeu",
+   "statut_gain": "guides",
+   "commerces": [
+    {
+     "nom": "Banque de Looty Bay",
+     "reperes": [
+      "lieu0"
+     ]
+    },
+    {
+     "nom": "Galerie d'art",
+     "reperes": [
+      "lieu14"
+     ],
+     "vu": "12 contre 12, +300 000 $ par heure, minimum 200 000 $ sur le compte du clan."
+    },
+    {
+     "nom": "Grand Hôtel",
+     "reperes": [
+      "lieu7"
+     ]
+    }
+   ],
+   "revenu_h": 300000,
+   "statut_revenu": "jeu"
+  }
+ ],
+ "groupes_note": "Le panneau à l'entrée de chaque commerce affiche le vrai format (3, 6 ou 12 contre autant), la mise minimum et le revenu par heure : vus en jeu pour la pharmacie (3 contre 3) et la galerie (12 contre 12). Le reste de la liste vient d'un site de fans ; un joueur a vu une station-service à 50 000 $ au lieu de 100 000 $. Le revenu des 6 contre 6 est calculé : les guides donnent 250 000, 500 000 et 900 000 $, ce qui fait 3 heures de revenu (83 333 × 3 et 300 000 × 3), donc environ 166 667 $ par heure.",
+ "districts": {
+  "rapporte": [
+   {
+    "txt": "Une part de toutes les taxes que touchent les propriétaires de colonie du district.",
+    "statut": "kefir"
+   },
+   {
+    "txt": "Un blanchiment plus rapide pour le clan : plus le niveau du district est haut, plus le bonus est gros.",
+    "statut": "kefir"
+   },
+   {
+    "txt": "Chaque district a un centre de vente pour ses habitants, avec des prix souvent bien plus hauts qu'à Looty Bay (Kefir). Les guides disent que le clan qui tient le district y a accès.",
+    "statut": "guides"
+   },
+   {
+    "txt": "Le droit de réclamer les districts voisins.",
+    "statut": "guides"
+   }
+  ],
+  "conditions": [
+   {
+    "txt": "Une seule réclamation de district à la fois (« You already made a claim on a district »), et un minimum sur le compte du clan, affiché par le jeu.",
+    "statut": "jeu"
+   },
+   {
+    "txt": "Rang Officier ou Chef pour réclamer.",
+    "statut": "guides"
+   },
+   {
+    "txt": "Un guide dit qu'il faut déjà tenir un district voisin ; BoulCrew en a pris un sans en avoir.",
+    "statut": "guides"
+   }
+  ],
+  "hautes_terres": "Hautes-Terres (le district du centre) : le chef du clan qui le tient devient le Gouverneur de l'ombre, le seul de tout le jeu. Son clan blanchit au meilleur taux et taxe tous les autres clans (Kefir, 28 oct.)."
+ },
+ "argent": [
+  {
+   "txt": "L'argent des commerces revient au clan. Il se récupère au camion « Debt Collectors » de la colonie où habite le chef du clan : c'est le chef qui doit avoir une colonie.",
+   "statut": "guides"
+  },
+  {
+   "txt": "District : le clan prend une part des taxes que touchent les propriétaires de colonie du district.",
+   "statut": "kefir"
+  },
+  {
+   "txt": "Commerces : le jeu annonce un meilleur blanchiment « pour tout le clan », en trois forces (amélioré, nettement amélioré, très amélioré). Les districts aussi font blanchir plus vite.",
+   "statut": "jeu"
+  }
+ ],
+ "horaires": [
+  {
+   "txt": "Commerces : un cycle de 4 heures, vu sur le panneau de la galerie (2 h 30 d'enchères, 1 h d'attente, puis 30 min de combat). Le panneau affiche « Sit-down ends in » avec le temps restant.",
+   "statut": "jeu"
+  },
+  {
+   "txt": "Pour un commerce déjà tenu, c'est le clan qui le tient qui choisit l'heure du combat.",
+   "statut": "guides"
+  },
+  {
+   "txt": "Districts : un guide a relevé « 20 h à 6 h » pour les réclamations et les combats, sans le fuseau ; un autre donne 10 h à 19 h et 21 h à 22 h 30 heure de Moscou (8 h à 17 h et 19 h à 20 h 30 en France). Regarde l'écran du district en jeu.",
+   "statut": "guides"
+  },
+  {
+   "txt": "La plupart des clans commencent les guerres de commerces le 2e, 3e ou 4e jour du serveur.",
+   "statut": "joueur"
+  },
+  {
+   "txt": "Tous les 7 jours, le raid fédéral remet le serveur à zéro : terrains, bases, armes et argent.",
+   "statut": "kefir"
+  },
+  {
+   "txt": "Donc ne misez pas le 7e jour : un commerce gagné juste avant le raid ne rapporte que quelques heures. Gagné le 2e jour, il rapporte presque toute la semaine.",
+   "statut": "guides"
+  }
+ ],
+ "avant": [
+  {
+   "txt": "Garde assez sur le compte du clan : le panneau refuse la réclamation sous le minimum.",
+   "statut": "jeu"
+  },
+  {
+   "txt": "Si tu meurs, tu sors du combat et tu perds tout ce que tu portes : laisse tes objets de valeur.",
+   "statut": "jeu"
+  },
+  {
+   "txt": "Viens en voiture : le jeu prévient si tu arrives sans.",
+   "statut": "jeu"
+  },
+  {
+   "txt": "Quitte ton groupe avant d'entrer dans le combat.",
+   "statut": "guides"
+  },
+  {
+   "txt": "Rang Combattant au minimum : les recrues ne peuvent pas se battre.",
+   "statut": "guides"
+  },
+  {
+   "txt": "Grenades à gaz (elles passent l'armure), fumigènes et flashs pour entrer dans un bâtiment tenu.",
+   "statut": "guides"
+  },
+  {
+   "txt": "Le drapeau se prend avec une barre d'environ 1 200 points : il faut y rester.",
+   "statut": "guides"
+  }
+ ],
+ "video": {
+  "titre": "Comment avancer vite et efficacement en trio ?",
+  "auteur": "BoulCrew",
+  "date": "27 nov. 2026",
+  "url": "https://www.youtube.com/watch?v=1L2c8Wn04lA",
+  "points": [
+   "Un clan se crée à 3 pour 5 000 $ : pas besoin d'être 10 ou 50.",
+   "Peu de clans réclament les districts de niveau 1. Attendez le 2e jour, regardez lesquels sont déjà pris, et réclamez-en un libre : sur son serveur, 200 000 $ de mise, aucun combat, puis environ 4 500 $ toutes les 3 heures.",
+   "Guerres de commerces : 50 000 $ pour un 3 contre 3, 100 000 $ pour un 6 contre 6, qui rapporte plus. Le gagnant touche un revenu chaque heure.",
+   "À 3, vous pouvez faire tous les 3 contre 3 et même des 6 contre 6 : souvent l'autre clan n'est pas au complet, ou ne vient pas, selon l'heure.",
+   "Son clan : une victoire en 6 contre 6, une en 3 contre 3 et un district de niveau 1 = 1 500 000 $ toutes les 3 heures, pour 450 000 $ misés et seulement 2 combats.",
+   "Sur les serveurs très peuplés (de streamers), prendre un district sans combat sera sûrement plus dur."
+  ]
+ },
+ "sources": "Officiel : annonces Steam de Kefir (FAQ du 2 oct., « Global Map » du 24 sept., « Power Pyramid » du 28 oct.) et centre d'aide Kefir (clans, raid fédéral). Écrans du jeu : panneaux de la pharmacie et de la galerie publiés par AllThings.How et Timesaver, textes du jeu relevés par MetaForge et ROB RUN Wiki. Joueur : vidéo de BoulCrew (27 nov. 2026). Guides : MetaForge, Timesaver, robrun.info, ROB RUN Wiki (28 nov. 2026)."
+}

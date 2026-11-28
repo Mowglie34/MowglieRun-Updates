@@ -3,6 +3,19 @@
  "mot": "",
  "versions": [
   {
+   "version": "1.1.12",
+   "date": "2026-11-28",
+   "titre": "Guerres de clans",
+   "points": [
+    "Nouvelle page Guerres de clans (menu Outils) : comment prendre un commerce de Looty Bay ou un district de Sunny Canyon, en 5 étapes.",
+    "Les 22 commerces qu'un clan peut prendre, rangés par taille d'équipe (3, 6 ou 12 contre autant), avec la mise minimum et le revenu par heure (83 333 $ pour un 3 contre 3, 300 000 $ pour la galerie).",
+    "Qui touche l'argent : le district rapporte une part des taxes des colonies (Kefir), les commerces font mieux blanchir tout le clan, et d'après les guides leur revenu se récupère dans la colonie du chef du clan.",
+    "Quand se battre (le serveur repart à zéro tous les 7 jours, donc inutile de miser le dernier jour), et la liste à vérifier avant le combat.",
+    "Chaque info dit d'où elle vient : dit par Kefir, vu à l'écran du jeu, dit par un joueur, ou pas confirmé. Les conseils de la vidéo de BoulCrew sont résumés, avec un bouton pour la voir.",
+    "Carte : nouveau filtre « ⚔️ Conquêtes de clan » qui ne montre que ces 22 commerces, avec la taille d'équipe sur chaque repère, la mise et le revenu dans la fiche du lieu."
+   ]
+  },
+  {
    "version": "1.1.11",
    "date": "2026-11-27",
    "titre": "Total du jugement fiable, records du casier",
