@@ -1,5 +1,10 @@
 {
  "_aide": "Accès retirés (codes PC seulement : ce qui est envoyé est public). Part signé dans acces-liste.json, tout de suite avec l'envoi direct (Réglages › Accès des amis) ou avec la prochaine mise à jour : l'appli se bloque chez la personne dans les 10 minutes si elle est ouverte, sinon au prochain lancement connecté. connexion_jours = délai max sans vérification en ligne (0 = pas de limite).",
  "connexion_jours": 14,
- "retires": []
+ "retires": [
+  {
+   "m": "PC-EEDC-9B2B-B68D",
+   "d": "2026-11-30"
+  }
+ ]
 }

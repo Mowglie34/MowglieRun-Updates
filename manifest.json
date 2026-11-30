@@ -2,18 +2,18 @@
  "schema": 1,
  "auteur": "Mowglie34",
  "app": {
-  "version": "1.1.13",
+  "version": "1.1.14",
   "fichier": "MowglieRun.exe",
-  "sha256": "68ac086f8b6809cb57a14ed7f336ea0c535c4ea85f784d0c935bd15ca957ede7",
-  "taille": 11831808,
-  "notes": "Mon prochain wipe : Casier \u0026 journal : nouveau bloc « ⚖ Mon prochain wipe ». Entre ce que tu possèdes : l'appli te dit combien d'années de prison tu vas prendre, ton total après le wipe, ce qu'il manque pour les 40 ans et pour l'année suivante. · Tes années sont reprises toutes seules de ton casier. Bouton 🏨 Dette de Lenny (+10 ans, une seule fois, au-dessus des 40). · Il montre ce que tes années débloqueront : les recherches de Livraisons qui demandent de la prison et les grades de tatouage d'autorité. · Mécaniques › Serveur et wipe : les règles en détail (1 an par 500 000 $, 40 ans maximum, donc 20 000 000 $, ce qui compte, la dette de Lenny), avec un lien vers le calcul. Lien aussi en bas de Livraisons."
+  "sha256": "2ad0ba739d4b7d52bfd5c9a67e5ca99b3c215962691d4642cb5e870268008c3e",
+  "taille": 11843584,
+  "notes": "Gestion des accès : Côté Mowglie34 : les accès retirés sont rangés dans une catégorie à part, qu'on déplie pour les voir. · Un accès retiré peut être supprimé de la liste, après une vérification en ligne qu'il est bien bloqué, et avec une confirmation par le pseudo. · Rien ne change pour toi : l'appli marche comme avant."
  },
  "donnees": {
-  "version": "2026.11.30",
+  "version": "2026.11.30-2",
   "fichiers": {
    "acces.json": {
-    "sha256": "9e44fe1c08c2d142b4db65b787686552d301ae9d0b9f3c8d4c04012e8b5a8bdb",
-    "taille": 456
+    "sha256": "8bc86093cd737baf3ca6564e523fb6282dd252de76cd1b5ed4ab7e6d7463f9fa",
+    "taille": 516
    },
    "armes.json": {
     "sha256": "6d38a5804c82c71d898f5e5ff2f38b73296584569f5eca37580894ee95a9f5d4",
@@ -2188,12 +2188,12 @@
     "taille": 6686
    },
    "meta.json": {
-    "sha256": "aac6d068aadbd352ad4a9dca33eb733d8b8b9cea4066b14ba343578cec5aa975",
-    "taille": 1126
+    "sha256": "976cbf50dd9284ccf91ed7d438bf5c7227e1d3d7efc7410be24360c737242bdb",
+    "taille": 1128
    },
    "nouveautes.json": {
-    "sha256": "fb01996a5e41fabe1d149dd90d51c74a3e71a3887e2078c52bd010b40418c16e",
-    "taille": 10148
+    "sha256": "2a9f3eace610c45bac07a19782a03826ad15b41599c8a73f83310e4750187edf",
+    "taille": 10594
    },
    "patchs.json": {
     "sha256": "85befa2d97e1b30134d7cfb1f9a56fd313bbb92da641667d784f4878e1f2e15f",

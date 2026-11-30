@@ -3,6 +3,16 @@
  "mot": "",
  "versions": [
   {
+   "version": "1.1.14",
+   "date": "2026-11-30",
+   "titre": "Gestion des accès",
+   "points": [
+    "Côté Mowglie34 : les accès retirés sont rangés dans une catégorie à part, qu'on déplie pour les voir.",
+    "Un accès retiré peut être supprimé de la liste, après une vérification en ligne qu'il est bien bloqué, et avec une confirmation par le pseudo.",
+    "Rien ne change pour toi : l'appli marche comme avant."
+   ]
+  },
+  {
    "version": "1.1.13",
    "date": "2026-11-29",
    "titre": "Mon prochain wipe",
