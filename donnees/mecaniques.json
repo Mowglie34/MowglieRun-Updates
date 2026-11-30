@@ -72,10 +72,15 @@
    "id": "wipe",
    "titre": "Serveur et wipe",
    "points": [
-    "Wipe <b>tous les 7 jours</b>, serveur par serveur (7 jours après sa création).",
-    "Tu gardes : tatouages, autorité, skins, B-coins, premium. Tout le reste est perdu.",
-    "Au wipe, tes biens sont convertis en peine de prison et en autorité.",
-    "Peine maximale par État : 40 ans, 40 ans par 24 h, 1 200 ans au total."
+    "Wipe <b>tous les 7 jours</b>, serveur par serveur (7 jours après sa création) : c'est le raid fédéral (Kefir).",
+    "Tu gardes : tatouages, autorité (tes années de prison), skins, B-coins, premium. Tout le reste est perdu.",
+    "Au wipe, tes biens sont saisis et convertis en années de prison : <b>1 an par tranche de 500 000 $</b>, arrondi en dessous (moins de 500 000 $ = 0 an).",
+    "<b>40 ans maximum par wipe</b> : il faut donc <b>20 000 000 $</b> de biens pour les 40 ans. Au-delà, le reste ne compte plus.",
+    "Ce qui compte (annonce de Kefir du 11 nov.) : l'argent <b>blanchi</b>, les objets, les véhicules, l'immobilier, les terrains, ce que tu as débloqué dans Livraisons, et l'argent dépensé pour ton clan et en pots-de-vin. L'argent sale ne compte pas : blanchis avant le wipe.",
+    "Rembourser la <b>dette de Lenny</b> (1 000 000 $) donne <b>+10 ans</b>, <b>une seule fois</b>, en plus des 40 : ce wipe-là peut donc te donner <b>50 ans</b> (vu par un joueur).",
+    "Limites (patch du 17 nov.) : 40 ans par 24 h et 1 200 ans au total. Se rendre aux fédéraux raccourcit la peine ; les délits de ta fiche (contrebande, meurtres) la changent aussi, sans chiffres connus.",
+    "<a href=\"#journal/prison\"><b>⚖ Calculer mon prochain wipe</b></a> : dans Casier &amp; journal, entre ce que tu possèdes et l'appli te dit combien d'années tu vas prendre.",
+    "<span class=\"mut\">Chiffres relevés dans les fichiers du jeu par les sites de fans (ROB RUN Wiki, robrunstatus) : Kefir a confirmé la conversion et les limites, mais n'a pas publié les chiffres.</span>"
    ]
   },
   {
@@ -110,5 +115,41 @@
     "Plus elle est haute, plus tu trouves d'objets de valeur. Certains objets à jauge ne se remplissent qu'à partir d'un niveau."
    ]
   }
- ]
+ ],
+ "prison": {
+  "_aide": "Conversion des biens en années de prison au wipe (fichiers du jeu, relevés par les sites de fans) : par_an = $ par année, max_wipe = plafond par wipe, lenny = dette de Lenny, tatouages = années de chaque grade de tatouage d'autorité.",
+  "par_an": 500000,
+  "max_wipe": 40,
+  "lenny": {
+   "dette": 1000000,
+   "ans": 10
+  },
+  "max_jour": 40,
+  "max_total": 1200,
+  "tatouages": [
+   1,
+   5,
+   15,
+   40,
+   60,
+   80,
+   100,
+   120,
+   140,
+   160,
+   180,
+   200,
+   240,
+   320,
+   360,
+   400,
+   440,
+   480,
+   520,
+   560,
+   600,
+   700,
+   800
+  ]
+ }
 }

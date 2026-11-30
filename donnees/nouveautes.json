@@ -3,6 +3,17 @@
  "mot": "",
  "versions": [
   {
+   "version": "1.1.13",
+   "date": "2026-11-29",
+   "titre": "Mon prochain wipe",
+   "points": [
+    "Casier & journal : nouveau bloc « ⚖ Mon prochain wipe ». Entre ce que tu possèdes : l'appli te dit combien d'années de prison tu vas prendre, ton total après le wipe, ce qu'il manque pour les 40 ans et pour l'année suivante.",
+    "Tes années sont reprises toutes seules de ton casier. Bouton 🏨 Dette de Lenny (+10 ans, une seule fois, au-dessus des 40).",
+    "Il montre ce que tes années débloqueront : les recherches de Livraisons qui demandent de la prison et les grades de tatouage d'autorité.",
+    "Mécaniques › Serveur et wipe : les règles en détail (1 an par 500 000 $, 40 ans maximum, donc 20 000 000 $, ce qui compte, la dette de Lenny), avec un lien vers le calcul. Lien aussi en bas de Livraisons."
+   ]
+  },
+  {
    "version": "1.1.12",
    "date": "2026-11-28",
    "titre": "Guerres de clans",

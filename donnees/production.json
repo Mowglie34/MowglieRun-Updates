@@ -306,7 +306,6 @@
    "avec_compteuse": 630,
    "source": "Mesuré par des joueurs (bureau nu : 450 $ par tick d'environ 10 s ; 630 $ avec une compteuse de billets). Exemple : 500 000 $ en environ 2 h."
   },
-  "vip": 0.5,
   "compteuses": [
    {
     "id": "money_workbench_speedup_1",
@@ -406,7 +405,7 @@
   "conseils": [
    "<b>Charge le bureau avant de te déconnecter</b> : il continue hors ligne.",
    "Tu ne prends que <b>20 000 $</b> à la fois sur le bureau (et 10 000 $ sur un échangeur, une caisse de colonie…).",
-   "La vitesse dépend du niveau de la colonie, des compteuses, du quartier tenu par ton clan et du VIP (+50 %).",
+   "La vitesse dépend du niveau de la colonie, des compteuses, et du quartier tenu par ton clan.",
    "Chez toi : pas de commission. Dans la colonie d'un autre, le propriétaire prend sa part (5 % en colonie niveau 1).",
    "Un câble de blanchiment abîmé divise la vitesse par 2.",
    "Sans base : la planque de Lenny (6 × 25 000 $) ou le blanchiment sur le personnage (1 propre pour 2 sales, 100 000 $ sale maximum).",

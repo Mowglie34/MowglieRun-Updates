@@ -2,14 +2,14 @@
  "schema": 1,
  "auteur": "Mowglie34",
  "app": {
-  "version": "1.1.12",
+  "version": "1.1.13",
   "fichier": "MowglieRun.exe",
-  "sha256": "80790a503dbbea4312834972b75d6c2091dee356cdd04ebb227644f3c5bfc836",
-  "taille": 11820544,
-  "notes": "Guerres de clans : Nouvelle page Guerres de clans (menu Outils) : comment prendre un commerce de Looty Bay ou un district de Sunny Canyon, en 5 étapes. · Les 22 commerces qu'un clan peut prendre, rangés par taille d'équipe (3, 6 ou 12 contre autant), avec la mise minimum et le revenu par heure (83 333 $ pour un 3 contre 3, 300 000 $ pour la galerie). · Qui touche l'argent : le district rapporte une part des taxes des colonies (Kefir), les commerces font mieux blanchir tout le clan, et d'après les guides leur revenu se récupère dans la colonie du chef du clan. · Quand se battre (le serveur repart à zéro tous les 7 jours, donc inutile de miser le dernier jour), et la liste à vérifier avant le combat. · Chaque info dit d'où elle vient : dit par Kefir, vu à l'écran du jeu, dit par un joueur, ou pas confirmé. Les conseils de la vidéo de BoulCrew sont résumés, avec un bouton pour la voir. · Carte : nouveau filtre « ⚔️ Conquêtes de clan » qui ne montre que ces 22 commerces, avec la taille d'équipe sur chaque repère, la mise et le revenu dans la fiche du lieu."
+  "sha256": "68ac086f8b6809cb57a14ed7f336ea0c535c4ea85f784d0c935bd15ca957ede7",
+  "taille": 11831808,
+  "notes": "Mon prochain wipe : Casier \u0026 journal : nouveau bloc « ⚖ Mon prochain wipe ». Entre ce que tu possèdes : l'appli te dit combien d'années de prison tu vas prendre, ton total après le wipe, ce qu'il manque pour les 40 ans et pour l'année suivante. · Tes années sont reprises toutes seules de ton casier. Bouton 🏨 Dette de Lenny (+10 ans, une seule fois, au-dessus des 40). · Il montre ce que tes années débloqueront : les recherches de Livraisons qui demandent de la prison et les grades de tatouage d'autorité. · Mécaniques › Serveur et wipe : les règles en détail (1 an par 500 000 $, 40 ans maximum, donc 20 000 000 $, ce qui compte, la dette de Lenny), avec un lien vers le calcul. Lien aussi en bas de Livraisons."
  },
  "donnees": {
-  "version": "2026.11.28-2",
+  "version": "2026.11.30",
   "fichiers": {
    "acces.json": {
     "sha256": "9e44fe1c08c2d142b4db65b787686552d301ae9d0b9f3c8d4c04012e8b5a8bdb",
@@ -2184,24 +2184,24 @@
     "taille": 21139
    },
    "mecaniques.json": {
-    "sha256": "f133a8bdd73e52ef91779ba340a5bb55649ff028031d1997408792f4435b9f30",
-    "taille": 4818
+    "sha256": "1f6920a8f2241cf5cd6371068331ceaa396852917551507dc6460ed9e0a23e15",
+    "taille": 6686
    },
    "meta.json": {
-    "sha256": "1fb1acf045ad83b85ed438c428c964c6998f84a1edcf2389199f4b081602ef56",
-    "taille": 1128
+    "sha256": "aac6d068aadbd352ad4a9dca33eb733d8b8b9cea4066b14ba343578cec5aa975",
+    "taille": 1126
    },
    "nouveautes.json": {
-    "sha256": "399b1b6feb429928a55e5fad9b2ccb076ba5a9a5ecebca7d47b5d2983790c86d",
-    "taille": 9300
+    "sha256": "fb01996a5e41fabe1d149dd90d51c74a3e71a3887e2078c52bd010b40418c16e",
+    "taille": 10148
    },
    "patchs.json": {
     "sha256": "85befa2d97e1b30134d7cfb1f9a56fd313bbb92da641667d784f4878e1f2e15f",
     "taille": 4563
    },
    "production.json": {
-    "sha256": "c00c5626837c7d3d69030c7fc3ed37e765b5167a9f85ac818ba101cf3c2af94e",
-    "taille": 11543
+    "sha256": "67ba2bc8aada6dbf8ceb32f132f2a830f6466306a86f6abd4a7977dd576f23c5",
+    "taille": 11514
    },
    "regions.json": {
     "sha256": "2b542f5c9a511035e807a6e39d506f619ca48122a281a8b038d377121d5d97be",
