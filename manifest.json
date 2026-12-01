@@ -6,10 +6,10 @@
   "fichier": "MowglieRun.exe",
   "sha256": "2ad0ba739d4b7d52bfd5c9a67e5ca99b3c215962691d4642cb5e870268008c3e",
   "taille": 11843584,
-  "notes": "Gestion des accès : Côté Mowglie34 : les accès retirés sont rangés dans une catégorie à part, qu'on déplie pour les voir. · Un accès retiré peut être supprimé de la liste, après une vérification en ligne qu'il est bien bloqué, et avec une confirmation par le pseudo. · Rien ne change pour toi : l'appli marche comme avant."
+  "notes": "Petites améliorations."
  },
  "donnees": {
-  "version": "2026.11.30-2",
+  "version": "2026.12.01",
   "fichiers": {
    "acces.json": {
     "sha256": "8bc86093cd737baf3ca6564e523fb6282dd252de76cd1b5ed4ab7e6d7463f9fa",
@@ -2188,12 +2188,12 @@
     "taille": 6686
    },
    "meta.json": {
-    "sha256": "976cbf50dd9284ccf91ed7d438bf5c7227e1d3d7efc7410be24360c737242bdb",
-    "taille": 1128
+    "sha256": "3261f0daf9a559cdf02312160f543f0187381b2bbe7467d9c97c2cb64e327aba",
+    "taille": 1126
    },
    "nouveautes.json": {
-    "sha256": "2a9f3eace610c45bac07a19782a03826ad15b41599c8a73f83310e4750187edf",
-    "taille": 10594
+    "sha256": "fb01996a5e41fabe1d149dd90d51c74a3e71a3887e2078c52bd010b40418c16e",
+    "taille": 10148
    },
    "patchs.json": {
     "sha256": "85befa2d97e1b30134d7cfb1f9a56fd313bbb92da641667d784f4878e1f2e15f",
